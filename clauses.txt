@@ -1,0 +1,48 @@
+use pavan;
+CREATE TABLE Employe (
+EmpID INT PRIMARY KEY,
+Name VARCHAR(50),
+Department VARCHAR(30),
+Salary DECIMAL(10,2),
+Age INT,
+City VARCHAR(30),
+JoiningDate DATE
+);
+
+
+INSERT INTO Employe VALUES
+(101, 'Alice', 'HR', 45000, 25, 'Hyderabad', '2022-01-10'),
+(102, 'Bob', 'IT', 70000, 30, 'Chennai', '2021-06-15'),
+(103, 'Charlie', 'Finance', 55000, 28, 'Bangalore', '2020-08-20'),
+(104, 'David', 'IT', 80000, 35, 'Hyderabad', '2019-03-12'),
+(105, 'Eva', 'HR', 48000, 27, 'Mumbai', '2023-02-18'),
+(106, 'Frank', 'Sales', 60000, 31, 'Delhi', '2021-11-25'),
+(107, 'Grace', 'Finance', 75000, 29, 'Chennai', '2018-09-10'),
+(108, 'Henry', 'Sales', 52000, 26, 'Bangalore', '2022-07-05'),
+(109, 'Ivy', 'IT', 90000, 32, 'Mumbai', '2017-05-30'),
+(110, 'Jack', 'HR', 47000, 24, 'Delhi', '2023-01-12');
+select*from employe;
+select * from employe where salary < 60000;
+select * from employe where Department = 'IT';
+select * from employe where age <30;
+select * from employe where city = 'Hyderabad'
+order by salary ASC;
+select * from employe order by salary DESC;
+SELECT *
+FROM Employees
+WHERE Salary BETWEEN 50000 AND 80000
+ORDER BY Age ASC;
+select* from employe where Department = 'HR' order by 
+name ASC;
+SELECT *
+FROM Employees
+WHERE JoiningDate > '2021-01-01'
+ORDER BY JoiningDate DESC;
+SELECT *
+FROM Employees
+WHERE City IN ('Chennai', 'Bangalore')
+ORDER BY City ASC, Salary DESC;
+SELECT *
+FROM Employees
+WHERE Age > 25
+ORDER BY Department ASC, Salary DESC;
